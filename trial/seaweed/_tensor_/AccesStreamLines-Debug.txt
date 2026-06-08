@@ -1,0 +1,139 @@
+Entering Func():
+Read Vec File:
+origsize: 25
+flowSizX: 100 flowSizY: 100pVecMags: 1Entering Func():
+Read Vec File:
+origsize: 25
+flowSizX: 100 flowSizY: 100pVecMags: 320.876Entering Func():
+Read Vec File:
+origsize: 25
+flowSizX: 100 flowSizY: 100pVecMags: 185.536Entering Func():
+Read Vec File:
+origsize: 25
+flowSizX: 100 flowSizY: 100pVecMags: 185.536Entering Func():
+Read Vec File:
+origsize: 25
+flowSizX: 100 flowSizY: 100pVecMags: 836.441Entering Func():
+Read Vec File:
+origsize: 25
+flowSizX: 100 flowSizY: 100pVecMags: 886.433Entering Func():
+Read Vec File:
+origsize: 25
+flowSizX: 100 flowSizY: 100pVecMags: 1000Entering Func():
+Read Vec File:
+origsize: 25
+flowSizX: 100 flowSizY: 100pVecMags: 301.131Entering Func():
+Read Vec File:
+origsize: 25
+flowSizX: 100 flowSizY: 100pVecMags: 33.4707Entering Func():
+Read Vec File:
+origsize: 25
+flowSizX: 100 flowSizY: 100pVecMags: 368.269Entering Func():
+Read Vec File:
+origsize: 25
+flowSizX: 100 flowSizY: 100pVecMags: 1.39964Entering Func():
+Read Vec File:
+origsize: 25
+flowSizX: 100 flowSizY: 100pVecMags: 368.269Entering Func():
+Read Vec File:
+origsize: 25
+flowSizX: 100 flowSizY: 100pVecMags: 368.269Entering Func():
+Read Vec File:
+origsize: 25
+flowSizX: 100 flowSizY: 100pVecMags: 1.39964Entering Func():
+Read Vec File:
+origsize: 25
+flowSizX: 100 flowSizY: 100pVecMags: 1.39964Entering Func():
+Read Vec File:
+origsize: 25
+flowSizX: 100 flowSizY: 100pVecMags: 1.39964Entering Func():
+Read Vec File:
+origsize: 25
+flowSizX: 100 flowSizY: 100pVecMags: 368.269Entering Func():
+Read Vec File:
+origsize: 25
+flowSizX: 100 flowSizY: 100pVecMags: 368.269Entering Func():
+Read Vec File:
+origsize: 25
+flowSizX: 100 flowSizY: 100pVecMags: 368.269Entering Func():
+Read Vec File:
+origsize: 25
+flowSizX: 100 flowSizY: 100pVecMags: 368.469Entering Func():
+Read Vec File:
+origsize: 25
+flowSizX: 100 flowSizY: 100pVecMags: 1.39964Entering Func():
+Read Vec File:
+origsize: 25
+flowSizX: 100 flowSizY: 100pVecMags: 368.469Entering Func():
+Read Vec File:
+origsize: 25
+flowSizX: 100 flowSizY: 100pVecMags: 368.469Entering Func():
+Read Vec File:
+origsize: 25
+flowSizX: 100 flowSizY: 100pVecMags: 368.469Entering Func():
+Read Vec File:
+origsize: 25
+flowSizX: 100 flowSizY: 100pVecMags: 1.39964Entering Func():
+Read Vec File:
+origsize: 25
+flowSizX: 100 flowSizY: 100pVecMags: 1.39964Entering Func():
+Read Vec File:
+origsize: 25
+flowSizX: 100 flowSizY: 100pVecMags: 1.39964Entering Func():
+Read Vec File:
+origsize: 25
+flowSizX: 100 flowSizY: 100pVecMags: 1.39964Entering Func():
+Read Vec File:
+origsize: 25
+flowSizX: 100 flowSizY: 100pVecMags: 1.39964Entering Func():
+Read Vec File:
+origsize: 25
+flowSizX: 100 flowSizY: 100pVecMags: 368.469Entering Func():
+Read Vec File:
+origsize: 25
+flowSizX: 100 flowSizY: 100pVecMags: 368.469Entering Func():
+Read Vec File:
+origsize: 25
+flowSizX: 100 flowSizY: 100pVecMags: 368.469Entering Func():
+Read Vec File:
+origsize: 25
+flowSizX: 100 flowSizY: 100pVecMags: 681.842Entering Func():
+Read Vec File:
+origsize: 25
+flowSizX: 100 flowSizY: 100pVecMags: 350.482Entering Func():
+Read Vec File:
+origsize: 25
+flowSizX: 100 flowSizY: 100pVecMags: 681.742Entering Func():
+Read Vec File:
+origsize: 25
+flowSizX: 100 flowSizY: 100pVecMags: 350.382Entering Func():
+Read Vec File:
+origsize: 25
+flowSizX: 100 flowSizY: 100pVecMags: 681.742Entering Func():
+Read Vec File:
+origsize: 25
+flowSizX: 100 flowSizY: 100pVecMags: 350.382Entering Func():
+Read Vec File:
+origsize: 25
+flowSizX: 100 flowSizY: 100pVecMags: 681.742Entering Func():
+Read Vec File:
+origsize: 25
+flowSizX: 100 flowSizY: 100pVecMags: 350.382Entering Func():
+Read Vec File:
+origsize: 25
+flowSizX: 100 flowSizY: 100pVecMags: 681.742Entering Func():
+Read Vec File:
+origsize: 25
+flowSizX: 100 flowSizY: 100pVecMags: 350.382Entering Func():
+Read Vec File:
+origsize: 25
+flowSizX: 100 flowSizY: 100pVecMags: 681.742Entering Func():
+Read Vec File:
+origsize: 25
+flowSizX: 100 flowSizY: 100pVecMags: 350.382Entering Func():
+Read Vec File:
+origsize: 25
+flowSizX: 100 flowSizY: 100pVecMags: 681.742Entering Func():
+Read Vec File:
+origsize: 25
+flowSizX: 100 flowSizY: 100pVecMags: 350.382

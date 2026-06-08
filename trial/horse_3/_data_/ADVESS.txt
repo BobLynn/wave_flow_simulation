@@ -1,0 +1,95 @@
+
+
+--ACCESS  Spaced  Streamlines--
+
+-------------------------------
+Total   Streamlines =        53
+Total Time Consumed =     0.032
+Frames  Per  Second =    31.250
+-------------------------------
+
+-------------------------------
+
+Av-strm Intrp Samps =  97.49056
+Av-strm      Length =  99.92783
+-------------------------------
+
+Minimum       Error =  0.000010
+Maximum       Error =  0.000100
+-------------------------------
+
+Total  Dist  Checks =    103122
+Total  Cand  Checks =     21044
+Total  Samp  Checks =     82078
+-------------------------------
+
+Total  Intp  Checks =     49729
+Total  RK43  Checks =     32349
+-------------------------------
+
+Minimum  Step  Size =   0.15625
+Maximum  Step  Size =  13.55253
+-------------------------------
+
+Total    Candidates =     15657
+Outside  Candidates =       480
+Checked  Candidates =     15177
+-------------------------------
+Accepted Cand Prcnt =   0.34921
+Accepted Candidates =        53
+Accepted Can-checks =       888
+Xeptd Av-can-checks = 16.754717
+-------------------------------
+Declined Candidates =     15124
+Decld    Can-checks =     20156
+Decld Av-can-checks =  1.332716
+-------------------------------
+
+Total       Samples =      7775
+-------------------------------
+Accepted Samp Prcnt = 100.00000
+Accepted    Samples =      7775
+Accepted Smp-checks =     82078
+Xeptd Av-smp-checks = 10.556656
+-------------------------------
+Declined    Samples =         0
+Declined smp-checks =         0
+Decld Av-smp-checks = -1.#IND00
+-------------------------------
+
+Total Intrp Samples =      5167
+-------------------------------
+Xeptd Intrp Percent = 100.00000
+Xeptd Intrp Samples =      5167
+Xeptd Intrp SmpChks =     49729
+Xeptd Av-Intrp-chks =  9.624347
+-------------------------------
+Decld Intrp Samples =         0
+Decld Intrp SmpChks =         0
+Decld Av-Intrp-chks = -1.#IND00
+-------------------------------
+
+Total RawRK Samples =      2608
+-------------------------------
+Xeptd RawRK Percent = 100.00000
+Xeptd RawRK Samples =      2608
+Xeptd RawRK SmpChks =     32349
+Xeptd Av-RawRK-chks = 12.403758
+-------------------------------
+Decld RawRK Samples =         0
+Decld RawRK SmpChks =         0
+Decld Av-RawRK-chks = -1.#IND00
+-------------------------------
+
+Total   Streamlines =        53
+Xeptd   Streamlines =        53
+Av-streamline Samps = 146.69812
+-------------------------------
+
+Min  Mem  Footprint =   0.11509
+Max  Mem  Footprint =   0.28519
+Avr  Mem  Footprint =   0.19981
+Streamline Mem Size =   0.05932
+-------------------------------
+
+

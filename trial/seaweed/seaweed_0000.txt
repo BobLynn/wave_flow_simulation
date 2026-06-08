@@ -1,0 +1,2 @@
+ID: 1, sep: 4, rat: 1.6, style_width: 0.5, style_sharpness: 1
+ID: 2, sep: 4, rat: 1.6, style_width: 0.5, style_sharpness: 1

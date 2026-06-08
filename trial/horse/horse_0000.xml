@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="ISO-8859-1"?>
+<Group>
+  <!--PatchArray-->
+  <TPatch>
+    <Transform anchor="0.500000 0.507510" orientation="0.000000" scale="1.000000 1.000000"/>
+    <FrontImage>D:\MY_CODING_PROJECTS\Stream_Animation\03_Line Art Animation\LineArtCoherenceTool\Streamline Corresponding\wave_flow_simulation\trial\horse\horse_0000.png</FrontImage>
+    <Mesh>D:\MY_CODING_PROJECTS\Stream_Animation\03_Line Art Animation\LineArtCoherenceTool\Streamline Corresponding\wave_flow_simulation\trial\horse\horse_0000.obj</Mesh>
+    <Segmentation>D:\MY_CODING_PROJECTS\Stream_Animation\03_Line Art Animation\LineArtCoherenceTool\Streamline Corresponding\wave_flow_simulation\trial\horse\horse_0000.seg</Segmentation>
+    <Path>
+      <ID>1</ID>
+      <Handles>
+        <location>0.212619 0.161454</location>
+        <slope>0 0</slope>
+        <inflate>0.01</inflate>
+      </Handles>
+      
+    </Path>
+  </TPatch>
+</Group>

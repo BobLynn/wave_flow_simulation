@@ -1,0 +1,1 @@
+std::string text_super_path	 = "D:\\MY_CODING_PROJECTS\\Stream_Animation\\03_Line Art Animation\\LineArtCoherenceTool\\Streamline Corresponding\\wave_flow_simulation\\trial\\owl\\owl_0000";
