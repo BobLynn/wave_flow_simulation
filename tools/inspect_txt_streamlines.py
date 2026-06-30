@@ -1,7 +1,11 @@
 import numpy as np
 import matplotlib.pyplot as plt
+from pathlib import Path
 # from tqdm import tqdm
 # import time
+
+APP_ROOT = Path(__file__).resolve().parents[1]
+DEFAULT_TXT = APP_ROOT / "data" / "samples" / "parsed_data_owl_clip_2.txt"
 
 def read_stl_2d(file_content):
     all_segments = []
@@ -59,13 +63,7 @@ def plot_2d_lines(segments):
 
 # 主程序
 def main():
-    # 讀取文件內容
-    with open('parsed_data_owl_clip_2.txt', 'r', encoding='utf-8') as f:
-        # parsed_data_horse_clip_1_2.txt
-        # parsed_data_horse_clip_1.txt
-        # parsed_data_horse_clip_7.txt
-        # parsed_data_owl_clip_1.txt
-        # parsed_data_owl_clip_2.txt
+    with open(DEFAULT_TXT, 'r', encoding='utf-8') as f:
         file_content = f.read()
     
     # 解析頂點

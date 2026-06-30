@@ -6,11 +6,15 @@ import math
 from scipy.interpolate import splprep, splev
 import numpy as np
 import os
-import glob
+from pathlib import Path
 
 from tkinter import *
 import customtkinter
 from tkinter import messagebox
+
+APP_ROOT = Path(__file__).resolve().parents[1]
+SAMPLE_DATA_DIR = APP_ROOT / "data" / "samples"
+OUTPUT_DIR = APP_ROOT / "outputs" / "generated_frames"
 
 # 檔案選擇視窗類別
 class STLFileSelector:
@@ -37,11 +41,11 @@ class STLFileSelector:
         )
         title_label.pack(pady=20)
         
-        # 搜尋當前目錄下的STL檔案
-        stl_files = glob.glob("*.stl")
+        # 搜尋範例資料夾下的 STL 檔案
+        stl_files = sorted(SAMPLE_DATA_DIR.glob("*.stl"))
         
         if not stl_files:
-            messagebox.showerror("錯誤", "當前目錄下沒有找到STL檔案")
+            messagebox.showerror("錯誤", f"找不到 STL 檔案：{SAMPLE_DATA_DIR}")
             self.root.destroy()
             return None
             
@@ -58,19 +62,19 @@ class STLFileSelector:
         list_label.pack(pady=10)
         
         # 檔案選擇變數
-        self.selected_var = StringVar(value=stl_files[0])
+        self.selected_var = StringVar(value=str(stl_files[0]))
         
         # 創建檔案選項
-        for file in stl_files:
+        for file_path in stl_files:
             # 獲取檔案大小
-            file_size = os.path.getsize(file) / 1024  # KB
-            display_text = f"{file} ({file_size:.1f} KB)"
+            file_size = file_path.stat().st_size / 1024  # KB
+            display_text = f"{file_path.name} ({file_size:.1f} KB)"
             
             radio_button = customtkinter.CTkRadioButton(
                 list_frame,
                 text=display_text,
                 variable=self.selected_var,
-                value=file,
+                value=str(file_path),
                 font=customtkinter.CTkFont(size=12)
             )
             radio_button.pack(pady=5, padx=20, anchor="w")
@@ -124,9 +128,10 @@ class STLFileSelector:
 def load_stl_file(filename):
     every_line = []
     current_line = []
+    file_path = Path(filename)
     
     try:
-        with open(filename, 'r') as f:
+        with open(file_path, 'r') as f:
             # 讀取前三個數字（分別代表不同的線段數量）
             num_lines = [int(f.readline().strip()) for _ in range(3)]
             
@@ -192,7 +197,8 @@ def start_simulation(every_line, filename):
     PREVIEW_HEIGHT = WINDOW_HEIGHT
     
     screen = pygame.display.set_mode((WINDOW_WIDTH, WINDOW_HEIGHT))
-    pygame.display.set_caption(f'Streamline Wave Flow - {filename}')
+    display_filename = Path(filename).name
+    pygame.display.set_caption(f'Streamline Wave Flow - {display_filename}')
     font = pygame.font.SysFont(None, 24)
     small_font = pygame.font.SysFont(None, 20)
     
@@ -441,22 +447,22 @@ def start_simulation(every_line, filename):
     
     # 控制函數
     def toggle_axes():
-        global show_axes
+        nonlocal show_axes
         show_axes = not show_axes
         axes_button.text = "Hide Axes" if show_axes else "Show Axes"
     
     def toggle_coordinates():
-        global show_coordinates
+        nonlocal show_coordinates
         show_coordinates = not show_coordinates
         coord_button.text = "Hide Coordinates" if show_coordinates else "Show Coordinates"
     
     def toggle_output():
-        global is_outputting
+        nonlocal is_outputting
         is_outputting = not is_outputting
         output_button.text = "Stop Exporting" if is_outputting else "Start Exporting"
     
     def toggle_crossing():
-        global allow_crossing
+        nonlocal allow_crossing
         allow_crossing = not allow_crossing
         crossing_button.text = "Disable Crossing" if allow_crossing else "Enable Crossing"
         
@@ -505,9 +511,8 @@ def start_simulation(every_line, filename):
     wind_timer = 0
     wind_period = 60
     
-    output_directory = "output_frames"
-    if not os.path.exists(output_directory):
-        os.makedirs(output_directory)
+    output_directory = OUTPUT_DIR
+    output_directory.mkdir(parents=True, exist_ok=True)
     frame_count = 0
     output_interval = 10
     
@@ -591,7 +596,7 @@ def start_simulation(every_line, filename):
         screen.blit(title_text, (20, 20))
         
         # 檔案名稱顯示
-        file_text = small_font.render(f"File: {filename}", True, (200, 255, 200))
+        file_text = small_font.render(f"File: {display_filename}", True, (200, 255, 200))
         screen.blit(file_text, (20, 45))
         
         # Physics Simulation Tools
@@ -676,7 +681,7 @@ def start_simulation(every_line, filename):
         
         # 輸出檔案
         if is_outputting and frame_count % output_interval == 0:
-            output_filename = os.path.join(output_directory, f"frame_{frame_count:05d}.stl")
+            output_filename = output_directory / f"frame_{frame_count:05d}.stl"
             with open(output_filename, 'w') as f:
                 f.write(f"{len(stream_lines)}\n")
                 f.write("0\n")

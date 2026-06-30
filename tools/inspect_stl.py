@@ -1,5 +1,9 @@
 import numpy as np
 import matplotlib.pyplot as plt
+from pathlib import Path
+
+APP_ROOT = Path(__file__).resolve().parents[1]
+DEFAULT_STL = APP_ROOT / "data" / "samples" / "output_frame_72810.stl"
 
 def read_stl_coordinates(file_path):
     # 讀取文件
@@ -71,17 +75,8 @@ def plot_coordinates(coordinates):
     plt.show()
 
 def main():
-    # 文件路徑
-    file_path = 'output_frame_72810.stl'
-    # owl_0000_clip_3horse_0000_clip_10.stl
-    # seaweed_0000_clip_1.stl
-    # seaweed_0000_clip_2.stl
-    # horse_0000_clip_10.stl
-    
-    # 讀取座標
+    file_path = DEFAULT_STL
     coordinates = read_stl_coordinates(file_path)
-    
-    # 繪製圖形
     plot_coordinates(coordinates)
 
 if __name__ == '__main__':

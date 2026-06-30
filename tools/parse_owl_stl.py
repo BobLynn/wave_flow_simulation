@@ -1,8 +1,9 @@
-import os
+from pathlib import Path
 
 # 文件路径
-file_path = 'trial/owl/_tensor_/owl_0000_clip_2.stl'
-output_path = './parsed_data_owl_clip_2.txt'
+APP_ROOT = Path(__file__).resolve().parents[1]
+file_path = APP_ROOT / "data" / "trials" / "trial_runs" / "owl" / "_tensor_" / "owl_0000_clip_2.stl"
+output_path = APP_ROOT / "data" / "samples" / "parsed_data_owl_clip_2.txt"
 
 # 读取文件并解析内容
 vertices = []

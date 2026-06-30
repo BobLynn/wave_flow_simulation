@@ -1,0 +1,7 @@
+Box2D
+customtkinter
+matplotlib
+numpy
+pygame
+PyQt5
+scipy
